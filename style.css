@@ -1,0 +1,431 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+}
+
+nav {
+    padding: 30px 50px;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    align-items: center;
+    font-weight: bold;
+}
+
+.logo-part {
+    display: flex;
+}
+
+
+.logo-part .text {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.logo-part {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.logo-part img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+.many {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    font-size: 25px;
+}
+
+.many a {
+    color: black;
+    text-decoration: none;
+}
+
+.lang {
+    display: flex;
+    font-size: 25px;
+    gap: 10px;
+}
+
+.hero {
+    background-image: url(https://times-school.uz/img/banner.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+}
+
+.hero .text {
+    font-size: 50px;
+    color: white;
+    margin-top: 10px;
+    margin-left: 250px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+.weather {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.weather a {
+    color: black;
+    text-decoration: none;
+    padding: 20px 50px;
+    background: navy;
+    border-radius: 12px;
+    width: 400px;
+    font-size: 30px;
+}
+
+.social-part {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    color: white;
+    padding-right: 100px;
+}
+
+.social-part p {
+    font-weight: bold;
+    font-size: 1.3rem;
+    margin-left: 2rem;
+}
+
+.social-btns {
+    display: flex;
+    gap: 20px;
+    background: navy;
+    width: fit-content;
+    padding: 20px 50px;
+    border-radius: 50px;
+}
+
+.social-btns div {
+    border: 2px solid white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    transition: 0.3s ease;
+}
+
+.social-btns div:hover {
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+.sp-text {
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+.hero .weather a {
+    color: white;
+}
+.ABOUT {
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    color: navy;
+}
+.US {
+    display: flex;
+    font-size: 20px;
+    gap: 50px;
+    margin: 0 100px;
+    align-items: center;
+}
+.US p {
+    line-height: 1.6;
+    letter-spacing: 0.1rem;
+    max-width: 50%;
+}
+
+.line {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.line div {
+    border: 2px solid navy;
+    width: 25%;
+    height: 250px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    padding-bottom: 60px;
+}
+
+.line h4 {
+    margin: 20px 0;
+}
+
+.line img {
+    width: 100px;
+    height: 100px;
+}
+
+.text0015 {
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    color: navy;
+}
+
+.courses div {
+    display: flex;
+}
+
+.text-courses h1 {
+    font-size: 2rem;
+}
+
+
+.text0015 {
+    display: flex;
+    justify-content: center;
+}
+.text0015 {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.text9067 {
+    display: flex;
+    justify-content: center;
+    background: navy;
+    width: fit-content;
+    padding: 20px 50px;
+    border-radius: 20px;
+    font-size: 30px;
+    color: white;
+    align-items: center;
+}
+.TEAM h4 {
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+    color: navy;
+}
+.TEAM2 {
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+}
+.section {
+    background-image: url(https://i.pinimg.com/originals/5c/84/1b/5c841b8cff0a8834ceaf4de754e999e1.jpg);
+    background-position: center;
+    width: 400px;
+    
+}
+.section {
+    background-image: url(https://avatars.mds.yandex.net/i?id=0b714e3a44286badadf74f271dfaf74b_l-8485406-images-thumbs&n=13);
+    background-position: center;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 10%;
+}
+.text01 {
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    color: black;
+    background-position: center;
+    font-size: 50px;
+}
+.section h5 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.end {
+    display: flex;
+    justify-content: center;
+}
+
+
+
+.courses-banner {
+    width: 30%;
+    height: 400px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 20px;
+}
+
+.courses-line:nth-child(1) .courses-banner:nth-child(1) {
+    background-image: url(https://times-school.uz/img/s1.jpg);
+}
+.courses-line:nth-child(1) .courses-banner:nth-child(2) {
+    background-image: url(https://times-school.uz/img/s2.jpg);
+}
+.courses-line:nth-child(1) .courses-banner:nth-child(3) {
+    background-image: url(https://times-school.uz/img/s3.jpg);
+}
+.courses-line:nth-child(2) .courses-banner:nth-child(1) {
+    background-image: url(https://times-school.uz/img/s4.jpg);
+}
+.courses-line:nth-child(2) .courses-banner:nth-child(2) {
+    background-image: url(https://times-school.uz/img/s5.jpg);
+}
+.courses-line:nth-child(2) .courses-banner:nth-child(3) {
+    background-image: url(https://times-school.uz/img/s6.jpg);
+}
+.courses-line h1 {
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 20px;
+}
+
+.courses-line {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px 0;
+}
+.text-courses {
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+    color: navy;
+}
+.courses-banner {
+    font-size: 20px;
+}
+.take-test a {
+    color: white;
+    text-decoration: none;
+    padding: 20px 50px;
+    background: navy;
+    border-radius: 12px;
+    width: 350px;
+    font-size: 30px;
+}
+.take-test {
+    display: flex;
+    justify-content: center;
+}
+.team h5 {
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+    color: navy;
+}
+.team p {
+    font-size: 30px; 
+}
+.team-banner {
+    display: flex;
+    gap: 20px;
+    border: 2px solid navy;
+    padding: 80px;
+    margin: 30px;
+    border-radius: 20px;
+}
+.tb-info h3 {
+    font-size: 30px;
+}
+.tb-info h4 {
+    padding: 10px 10px;
+    background: navy;
+    width: 160px;
+    font-size: 20px;
+    color: white;
+}
+.students {
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    color: white;
+}
+.map {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.local {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.map iframe {
+    max-width: 90%;
+    border: 2px solid navy;
+    border-radius: 15px;
+}
+.map {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+
+.map iframe {
+    max-width: 90%;
+    border: 2px solid navy;
+    border-radius: 15px;
+}
+.bobur {
+    display: flex;
+    background-color: navy;
+    color: white;
+    padding: 80px 50px;
+    gap: 50px;
+    border-radius: 20px;
+}
+.students {
+    display: flex;
+    gap: 250px;
+}
+.bobur .result {
+    font-size: 40px;
+}
+.results {
+    padding: 20px 20px;
+}
+.end {
+    display: flex;
+    gap: 50px;
+    color: white;
+    background: navy;
+    padding: 100px 0px;
+}
+.end-courses {
+    font-size: 15px;
+}
+.about-end {
+    font-size: 15px;
+}
+.local-end {
+    font-size: 15px;
+}
+.local-text {
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    color: navy;
+}
